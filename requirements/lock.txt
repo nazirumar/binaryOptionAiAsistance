@@ -1,4 +1,4 @@
-﻿amqp==5.4.1
+amqp==5.4.1
 asgiref==3.12.1
 attrs==26.1.0
 billiard==4.3.1
@@ -11,7 +11,7 @@ click-plugins==1.1.1.2
 click-repl==0.4.1
 colorama==0.4.6
 coverage==7.16.2
-Django==5.2.18
+Django==5.2.20
 django-cors-headers==4.9.0
 django-environ==0.14.0
 djangorestframework==3.18.3
