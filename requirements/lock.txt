@@ -1,4 +1,4 @@
-﻿amqp==5.4.1
+amqp==5.4.1
 asgiref==3.12.1
 attrs==26.1.0
 billiard==4.3.1
@@ -44,7 +44,7 @@ referencing==0.37.0
 rpds-py==2026.9.1
 ruff==0.17.1
 six==1.17.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 structlog==26.1.0
 typing_extensions==4.16.0
 tzdata==2026.5
